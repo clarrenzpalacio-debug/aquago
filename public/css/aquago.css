@@ -1,0 +1,498 @@
+/* ==========================================================================
+   AquaGo - Water Delivery Management System
+   Unified Brand Stylesheet (Matching Figma UI/UX Presentation)
+   ========================================================================== */
+
+:root {
+    /* Brand Colors */
+    --aquago-primary: #2851e4;
+    --aquago-primary-hover: #1e41c4;
+    --aquago-primary-light: #ebf2ff;
+    --aquago-primary-subtle: #f0f4ff;
+    
+    /* Neutral & Text Colors */
+    --aquago-dark: #0a2957;
+    --aquago-text-dark: #1f3352;
+    --aquago-text-muted: #64748b;
+    --aquago-bg: #f6f9fd;
+    --aquago-card-border: #e2e8f0;
+    --aquago-sidebar-border: #e8eef5;
+    
+    /* Semantic Colors */
+    --aquago-success: #198754;
+    --aquago-success-light: #eaf7ee;
+    --aquago-warning: #f59e0b;
+    --aquago-danger: #dc3545;
+    --aquago-admin-purple: #6b4fd1;
+    
+    /* Layout Dimensions */
+    --sidebar-width: 250px;
+    --topbar-height: 72px;
+}
+
+/* Base Document Styling */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--aquago-bg);
+    color: var(--aquago-text-dark);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+/* Primary Buttons */
+.btn-primary {
+    background-color: var(--aquago-primary) !important;
+    border-color: var(--aquago-primary) !important;
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--aquago-primary-hover) !important;
+    border-color: var(--aquago-primary-hover) !important;
+    box-shadow: 0 4px 12px rgba(40, 81, 228, 0.25) !important;
+}
+
+/* Sidebar Navigation Layout */
+.sidebar {
+    width: var(--sidebar-width);
+    background: #ffffff;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    border-right: 1px solid var(--aquago-sidebar-border);
+    padding: 24px 18px;
+    box-shadow: 2px 0 12px rgba(10, 41, 87, 0.02);
+    z-index: 1020;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.sidebar-nav {
+    flex-grow: 1;
+    margin-bottom: 16px;
+}
+
+.sidebar-profile {
+    padding-top: 16px;
+    border-top: 1px solid var(--aquago-sidebar-border);
+    margin-top: auto;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 21px;
+    color: var(--aquago-primary);
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    letter-spacing: -0.3px;
+}
+
+.brand:hover {
+    color: var(--aquago-primary-hover);
+}
+
+.nav-link {
+    color: #475569;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 4px;
+    font-weight: 500;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.nav-link i {
+    font-size: 18px;
+    color: #64748b;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    background: #f1f5f9;
+    color: var(--aquago-primary);
+}
+
+.nav-link:hover i {
+    color: var(--aquago-primary);
+}
+
+.nav-link.active {
+    background: var(--aquago-primary-light);
+    color: var(--aquago-primary);
+    font-weight: 600;
+}
+
+.nav-link.active i {
+    color: var(--aquago-primary);
+}
+
+/* Topbar Header */
+.topbar {
+    background: #ffffff;
+    height: var(--topbar-height);
+    border-bottom: 1px solid var(--aquago-sidebar-border);
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+    margin-left: var(--sidebar-width);
+    box-shadow: 0 2px 6px rgba(10, 41, 87, 0.03);
+    position: sticky;
+    top: 0;
+    z-index: 1010;
+}
+
+/* Main Workspace */
+.main-content {
+    margin-left: var(--sidebar-width);
+    padding: 28px 32px;
+    min-height: calc(100vh - var(--topbar-height));
+    transition: margin-left 0.2s ease;
+}
+
+/* Cards & Surface Components */
+.card {
+    border: 1px solid var(--aquago-card-border) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 2px 10px rgba(10, 41, 87, 0.04) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background: #ffffff;
+}
+
+.card:hover {
+    box-shadow: 0 6px 20px rgba(10, 41, 87, 0.07) !important;
+}
+
+/* Form Controls */
+.form-control, .form-select {
+    border-color: #cbd5e1;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--aquago-primary);
+    box-shadow: 0 0 0 3px rgba(40, 81, 228, 0.15);
+}
+
+/* Badges */
+.badge {
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   Figma UI Component Specifics
+   ========================================================================== */
+
+/* Hero Banner (Figma Page 3) */
+.hero-banner {
+    background: linear-gradient(135deg, #e8f3fe 0%, #d8ecfe 50%, #cde5fc 100%);
+    border-radius: 20px;
+    padding: 36px 40px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #d4e5f7;
+}
+
+.hero-banner h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0d2b56;
+    margin-bottom: 8px;
+}
+
+.hero-banner p {
+    color: #4b6b94;
+    font-size: 14px;
+    margin-bottom: 24px;
+    max-width: 480px;
+}
+
+.feature-pill {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 10px 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(10, 41, 87, 0.04);
+}
+
+.feature-pill-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: #eef5ff;
+    color: var(--aquago-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.feature-pill-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--aquago-dark);
+}
+
+.feature-pill-sub {
+    font-size: 11px;
+    color: #64748b;
+}
+
+/* Station Card (Figma Page 3) */
+.station-card {
+    border-radius: 16px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--aquago-card-border);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.station-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(10, 41, 87, 0.08);
+}
+
+.station-card-img {
+    height: 140px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Filter Nav Pills (Figma Pages 5 & 13) */
+.filter-pills {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.filter-pill {
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #64748b;
+    background: #ffffff;
+    border: 1px solid var(--aquago-card-border);
+    transition: all 0.2s ease;
+}
+
+.filter-pill:hover {
+    background: #f1f5f9;
+    color: var(--aquago-primary);
+}
+
+.filter-pill.active {
+    background: var(--aquago-primary);
+    color: #ffffff;
+    border-color: var(--aquago-primary);
+    font-weight: 600;
+}
+
+/* Table Card (Figma Page 5, 13, 28-32) */
+.table-card {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid var(--aquago-card-border);
+    overflow: hidden;
+}
+
+.table-card table {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.table-card thead th {
+    background: #f8fafc;
+    color: #64748b;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--aquago-card-border);
+}
+
+.table-card tbody td {
+    padding: 16px 20px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.table-card tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Saved Station List Row (Figma Page 7) */
+.saved-station-item {
+    background: #ffffff;
+    border: 1px solid var(--aquago-card-border);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: box-shadow 0.2s ease;
+}
+
+.saved-station-item:hover {
+    box-shadow: 0 4px 16px rgba(10, 41, 87, 0.06);
+}
+
+/* Customer Account Left Nav (Figma Page 9) */
+.account-nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    border-radius: 12px;
+    color: #334155;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.account-nav-item:hover, .account-nav-item.active {
+    background: var(--aquago-primary-light);
+    color: var(--aquago-primary);
+    font-weight: 600;
+}
+
+/* Auth Split Card (Figma Pages 10 & 11) */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: #f0f4f9;
+}
+
+.auth-split-card {
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(10, 41, 87, 0.08);
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    border: 1px solid #e2e8f0;
+}
+
+.auth-sidebar-panel {
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    width: 44%;
+    padding: 48px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.auth-sidebar-panel h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1e3a8a;
+    line-height: 1.25;
+}
+
+.auth-sidebar-panel p {
+    color: #3b82f6;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.auth-form-panel {
+    width: 56%;
+    padding: 48px 44px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.btn-social {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #334155;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.btn-social:hover {
+    background: #f8fafc;
+}
+
+/* Map & Radar Animations */
+.truck-pulse {
+    position: relative;
+}
+
+.truck-pulse::after {
+    content: '';
+    position: absolute;
+    width: 44px;
+    height: 44px;
+    top: -7px;
+    left: -7px;
+    border-radius: 50%;
+    background: rgba(40, 81, 228, 0.35);
+    animation: pulse-ring 1.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes pulse-ring {
+    0% { transform: scale(0.6); opacity: 0.9; }
+    80%, 100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* Responsive Mobile Rules */
+@media (max-width: 991.98px) {
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.25s ease;
+    }
+    
+    .sidebar.show {
+        transform: translateX(0);
+    }
+    
+    .main-content, .topbar {
+        margin-left: 0 !important;
+    }
+    
+    .topbar {
+        padding: 0 16px;
+    }
+    
+    .main-content {
+        padding: 20px 16px;
+    }
+
+    .auth-split-card {
+        flex-direction: column;
+    }
+
+    .auth-sidebar-panel, .auth-form-panel {
+        width: 100%;
+        padding: 32px 24px;
+    }
+}
